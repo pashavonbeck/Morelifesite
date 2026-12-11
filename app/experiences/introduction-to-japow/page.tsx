@@ -91,7 +91,7 @@ export default function Page() {
         </p>
         <h3 className="story-h">Who it&rsquo;s for</h3>
         <p>
-          Beginners and early intermediate skiers and snowboarders. Maybe you&rsquo;ve never seen
+          Beginners and intermediate skiers and snowboarders. Maybe you&rsquo;ve never seen
           snow. Maybe you&rsquo;ve ridden a few times and want to feel more confident.
         </p>
         <p>

@@ -73,8 +73,8 @@ export const terms: { n: string; title: string; blocks: TermsBlock[] }[] = [
           ],
           [
             "28 January 2027 — Beginner trip",
-            "20 December 2026",
-            "29 December 2026"
+            "22 December 2026",
+            "14 January 2027"
           ],
           [
             "6 February 2027 — Intermediate trip",
@@ -108,7 +108,7 @@ export const terms: { n: string; title: string; blocks: TermsBlock[] }[] = [
     "title": "Final payments",
     "blocks": [
       {
-        "p": "Full payment is due 30 days before departure, on the dates shown above."
+        "p": "Full payment is due on the dates shown above."
       },
       {
         "p": "Guests who have paid a deposit must pay their remaining balance by the applicable deadline. Guests booking at the standard price must also pay the full trip price by that deadline."

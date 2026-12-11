@@ -78,8 +78,8 @@ export const terms: { n: string; title: string; blocks: TermsBlock[] }[] = [
           ],
           [
             "6 February 2027 — Intermediate trip",
-            "20 December 2026",
-            "7 January 2027"
+            "22 December 2026",
+            "14 January 2027"
           ]
         ]
       },

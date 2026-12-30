@@ -306,7 +306,10 @@ export const terms: { n: string; title: string; blocks: TermsBlock[] }[] = [
     "title": "Travel insurance",
     "blocks": [
       {
-        "p": "As a condition of participation, you must hold travel insurance appropriate for Japan and your planned activities for the duration of the trip."
+        "p": "As a condition of participation, you must hold travel insurance appropriate for Japan and your planned activities for the duration of the trip.",
+      },
+      {
+        "p": "If you travel without adequate insurance, you are responsible for the full cost of any medical, rescue, evacuation, cancellation or disruption expenses that arise."
       },
       {
         "p": "Check that your policy covers skiing or snowboarding, medical treatment, emergency evacuation and repatriation. Backcountry, off-piste and touring activities may require specific additional cover."

@@ -69,7 +69,7 @@ export const terms = {
         "You need to meet the stated ability level for this experience.",
         "The experience needs a minimum number of guests to run.",
         "The itinerary may change because of weather, snow conditions, safety or supplier availability.",
-        "Comprehensive travel insurance covering skiing or snowboarding is compulsory.",
+        "Comprehensive travel insurance covering skiing or snowboarding is compulsory. If you travel without adequate cover, you are responsible for the full cost of any medical, rescue, evacuation, cancellation or disruption expenses that arise.",
         "Your booking is subject to the full More Life Collective Booking Terms."
       ],
       "p": [
@@ -118,7 +118,7 @@ export const terms = {
         "You need to meet the stated ability level for this experience.",
         "The experience needs a minimum number of guests to run.",
         "The itinerary may change because of weather, snow conditions, safety or supplier availability.",
-        "Comprehensive travel insurance covering skiing, snowboarding and backcountry riding is compulsory.",
+        "Comprehensive travel insurance covering skiing, snowboarding and backcountry riding is compulsory. If you travel without adequate cover, you are responsible for the full cost of any medical, rescue, evacuation, cancellation or disruption expenses that arise.",
         "Your booking is subject to the full More Life Collective Booking Terms."
       ],
       "p": [
